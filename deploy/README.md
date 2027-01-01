@@ -43,7 +43,7 @@ Use **Check for Updates** on Unraid’s Docker page. Publishing a new image unde
 
 For scheduled notifications, enable Docker update checks and notifications in your Unraid settings. Community Applications approval is not required for registry image update detection. A locally built image has no public registry update to compare against, and a fixed version tag does not follow newer releases.
 
-To pin a release, use a version such as `ghcr.io/wranglatang/unraid-launcher:1.0.2`. `LAUNCHER_IMAGE` controls Compose only. Source builds remain available in [the optional build guide](../docs/BUILDING.md).
+To pin a release, use a version such as `ghcr.io/wranglatang/unraid-launcher:1.0.3`. `LAUNCHER_IMAGE` controls Compose only. Source builds remain available in [the optional build guide](../docs/BUILDING.md).
 
 For direct Docker, pull the new image, stop/remove the container, and repeat your original run command with the same environment and volume. Never remove the data volume as part of a normal update.
 
