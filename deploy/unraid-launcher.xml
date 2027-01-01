@@ -18,7 +18,8 @@
   <ExtraParams>--user=99:100 --security-opt=no-new-privileges:true --cap-drop=ALL</ExtraParams>
   <Requires>Unraid GraphQL API with Docker read access. Tailscale and MagicDNS are needed for Tailscale links. Use a trusted private network or an authenticated access layer.</Requires>
   <License>MIT</License>
-  <Changes>1.0.2: Self-contained Unraid installation fields, appdata ownership matching Unraid, and reviewed dependency/runtime updates.</Changes>
+  <Changes>1.0.3: Security rebuild with the Alpine BusyBox fix from #25 to address vulnerable base packages in the 1.0.2 image.
+1.0.2: Self-contained Unraid installation fields, appdata ownership matching Unraid, and reviewed dependency/runtime updates.</Changes>
   <Config Name="Web interface" Target="3000" Default="9999" Mode="tcp" Description="Host port for the launcher web interface." Type="Port" Display="always" Required="true" Mask="false">9999</Config>
   <Config Name="Dashboard data" Target="/data" Default="/mnt/user/appdata/unraid-launcher/data" Mode="rw" Description="Persistent favourites, folders and preferences. The Unraid template runs as UID 99 and GID 100. Preserve this mapping when updating." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/unraid-launcher/data</Config>
   <Config Name="Unraid WebGUI address" Target="UNRAID_URL" Default="" Description="Your server HTTP or HTTPS WebGUI origin, reachable from this container. Include a port if needed. Do not use localhost; the launcher appends the GraphQL path." Type="Variable" Display="always" Required="true" Mask="false"></Config>
