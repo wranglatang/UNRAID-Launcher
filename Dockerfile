@@ -8,6 +8,7 @@ COPY public ./public
 RUN npm run build
 
 FROM node:26-alpine AS runtime
+RUN apk add --no-cache --upgrade busybox busybox-binsh ssl_client
 ENV NODE_ENV=production PORT=3000 DATA_DIR=/data
 WORKDIR /app
 COPY package*.json ./
